@@ -8,7 +8,7 @@
   "models": [
     {
       "id": "teio",
-      "name": "Tokai Teio",
+      "name": "teio",
       "sr": 40000,
       "files": [
         { "name": "teio.pth",
