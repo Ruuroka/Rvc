@@ -11,8 +11,10 @@
       "name": "Amane 200e",
       "sr": 40000,
       "files": [
-        { "name": "Teio.pth", "url": "models/amane/Teio.pth" },
-        { "name": "added_IVF1204_Flat_nprobe_1_Teio_v2.index", "url": "models/amane/added_IVF1204_Flat_nprobe_1_Teio_v2.index" }
+        { "name": "teio.pth",
+        "url": "models/amane/teio.pth" },
+        { "name": "teio.index",
+        "url": "models/amane/teio.index" }
       ]
     }
   ]
