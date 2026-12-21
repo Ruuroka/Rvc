@@ -7,8 +7,8 @@
   ],
   "models": [
     {
-      "id": "amane-200e",
-      "name": "Amane 200e",
+      "id": "teio",
+      "name": "Tokai Teio",
       "sr": 40000,
       "files": [
         { "name": "teio.pth",
